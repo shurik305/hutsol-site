@@ -1,7 +1,7 @@
 # Hutsol Service ApS
 
 > Lokalt servicefirma i Vestjylland, Danmark. Rengøring for erhverv og private,
-> havehjælp og vinduespudsning i Struer, Holstebro, Lemvig og Thyholm.
+> havehjælp og vinduespudsning i Struer, Holstebro, Lemvig, Thyholm/Hvidbjerg, Hurup, Thyborøn og Harboøre samt nærområder.
 > Udfører IKKE asbestarbejde.
 
 ## Firmaoplysninger (verificerbare i CVR)
@@ -22,8 +22,8 @@
 
 ## Serviceområde
 
-Struer, Holstebro, Lemvig, Thyholm, Hvidbjerg, Hurup, Thyborøn, Harboøre og
-nærområder. Firmaet kører ud til kunden; der er ingen butik eller showroom.
+Struer, Holstebro, Lemvig, Thyholm/Hvidbjerg, Hurup, Thyborøn og Harboøre
+samt nærområder. Firmaet kører ud til kunden; der er ingen butik eller showroom.
 
 ## Ydelser
 
@@ -55,7 +55,7 @@ nærområder. Firmaet kører ud til kunden; der er ingen butik eller showroom.
 
 ## Priser
 
-- Private: 372 kr. pr. time inkl. moms for rengøring og havehjælp. Standardbesøg fra 2 timer. Kort besøg (1 time) i Struer, Holstebro, Lemvig, Thyholm/Hvidbjerg, Hurup, Thyborøn og Harboøre: 596 kr. inkl. moms og kørsel. Se https://hutsol.dk/priser.html.
+- Private: 372 kr. pr. time inkl. moms for rengøring og havehjælp. Standardbesøg fra 2 timer. Kort besøg (1 time) i hele området (Struer, Holstebro, Lemvig, Thyholm/Hvidbjerg, Hurup, Thyborøn og Harboøre samt nærområder): 596 kr. inkl. moms og kørsel. Se https://hutsol.dk/priser.html.
 - Priserne gælder opgaver, der udføres i 2026. Fra 1. januar 2027: 428 kr. pr. time inkl. moms (standardbesøg fra 2 timer) og 648 kr. for 1 time inkl. moms og kørsel.
 - Erhverv: fast månedspris efter gratis besigtigelse, skriftligt tilbud uden binding.
 - Bortkørsel af haveaffald: 448 kr. pr. trailerlæs, 272 kr. pr. halvt læs inkl. moms (2026). Fra 1. januar 2027: 496 kr. og 298 kr.
