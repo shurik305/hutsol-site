@@ -130,6 +130,13 @@
   .service-nav{display:flex;flex-wrap:wrap;gap:8px 18px;padding:14px 0 0;}
   .service-nav a{color:#fff;font-size:14px;font-weight:700;text-underline-offset:4px;}
   .service-nav a:focus-visible{outline:3px solid var(--sun);outline-offset:4px;}
+  .hero-eyebrow{font-size:14px;font-weight:700;letter-spacing:.04em;color:var(--sun);margin-bottom:10px;text-shadow:0 1px 8px rgba(0,0,0,.35);}
+  .hero-usp{font-size:21px !important;font-weight:700;margin-bottom:14px !important;}
+  .hero-price{display:inline-flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:10px;padding:10px 14px;font-size:17px;margin-bottom:18px;}
+  .hero-price b{font-size:22px;color:#fff;}
+  .hero-price span{flex-basis:100%;font-size:14px;opacity:.9;}
+  .hero-biz{display:inline-block;margin-top:14px;color:#fff;font-weight:600;font-size:15px;}
+  @media(max-width:560px){.hero-usp{font-size:18px !important;max-width:320px;}.hero-price b{font-size:20px;}}
 </style>
 <link rel="stylesheet" href="assets/site-nav.css?v=384a434e48">
 <link rel="stylesheet" href="card-links.css">
@@ -153,14 +160,16 @@
       <a class="nav-book" href="bestil.html#book-tid">Bestil online</a>
     </nav>
     <div class="hero">
-      <h1>Rengøring, havearbejde og vinduespudsning i Struer og på Thyholm</h1>
-      <p>For virksomheder, boligforeninger og private i Struer, Holstebro, Lemvig, Thyholm/Hvidbjerg, Hurup, Thyborøn og Harboøre samt nærområder. Fast aftale eller enkeltopgave med samme kontaktperson og skriftligt tilbud.</p>
+      <div class="hero-eyebrow">Struer · Holstebro · Lemvig · Thyholm</div>
+      <h1>Lokal hjælp til rengøring, have og vinduer</h1>
+      <p class="hero-usp">Fast pris, du kan se – og du booker selv.</p>
+      <div class="hero-price"><b>2 timer: 744 kr.</b> inkl. moms og kørsel<span>Fra 1. januar 2027: 856 kr.</span></div>
       <div class="hero-actions">
-        <a class="btn" href="bestil.html#book-tid">Bestil online</a>
-        <a class="btn alt" href="tel:+4577178588">Ring til os</a>
+        <a class="btn" href="bestil.html#book-tid">Book tid online</a>
+        <a class="btn alt" href="tel:+4577178588">Ring 77 17 85 88</a>
       </div>
-      <a class="hero-quote" href="bestil.html#tilbud">Få et tilbud</a>
-      <div class="tags">✔ <b>Lokalt firma på Thyholm</b> &nbsp; ✔ <b>Forsikret</b> &nbsp; ✔ <b>Fast aftale eller enkeltopgave</b> &nbsp; ✔ <b>Gratis tilbud</b></div>
+      <a class="hero-biz" href="erhvervsrengoering.html">Virksomhed? Fast månedspris efter gratis besigtigelse →</a>
+      <div class="tags">✔ <b>Lokalt firma på Thyholm</b> &nbsp; ✔ <b>Forsikret</b> &nbsp; ✔ <b>Gratis tilbud</b></div>
     </div>
   </div>
 </header>
