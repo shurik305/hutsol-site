@@ -77,7 +77,8 @@
     .wizard-footer .linkish{font-weight:700;text-decoration:none;}
     .form-meta{margin-top:8px;color:#687686;}
     .form-status{min-height:28px;margin-top:18px;font-size:14px;}
-    .form-status[data-state="success"]{color:#165b30;}
+    .form-status[data-state="success"]{padding:20px 24px;border:1px solid #a6cbb5;border-radius:12px;background:#f1f8f4;color:#19452e;line-height:1.5;}
+    .form-status[data-state="success"] strong{display:block;margin-bottom:4px;font-size:1.2rem;}
     .form-status[data-state="error"]{color:#8b2f1b;}
     .hp{position:absolute;left:-5000px;opacity:0;pointer-events:none;}
     footer{background:var(--ink);color:#cfd8e3;font-size:13px;padding:22px 0;}
@@ -585,7 +586,7 @@
         syncWizard();
         bookingStatus.dataset.state = 'success';
         if (window.hutsolTrack) window.hutsolTrack('lead');
-        bookingStatus.innerHTML = 'Tak for din henvendelse. Vi vender tilbage hurtigst muligt.<br>Haster det? Ring på +45 77 17 85 88.';
+        bookingStatus.innerHTML = '<strong>Tak! Vi har modtaget din henvendelse.</strong>Vi gennemgår din henvendelse og kontakter dig hurtigst muligt på mail eller telefon.';
         revealStatus();
       } catch (error) {
         bookingStatus.dataset.state = 'error';
