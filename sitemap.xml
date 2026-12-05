@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://hutsol.dk/</loc><lastmod>2026-11-15</lastmod></url>
+  <url><loc>https://hutsol.dk/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://hutsol.dk/bestil.html</loc><lastmod>2026-11-19</lastmod></url>
-  <url><loc>https://hutsol.dk/privatliv.html</loc><lastmod>2026-11-15</lastmod></url>
+  <url><loc>https://hutsol.dk/privatliv.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://hutsol.dk/erhvervsrengoering.html</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://hutsol.dk/fast-service.html</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://hutsol.dk/rengoering-holstebro.html</loc><lastmod>2026-11-29</lastmod></url>
@@ -27,4 +27,11 @@
   <url><loc>https://hutsol.dk/byggepladsrengoering.html</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://hutsol.dk/tagrender.html</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://hutsol.dk/klinikrengoering.html</loc><lastmod>2026-11-19</lastmod></url>
+  <url><loc>https://hutsol.dk/byg/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://hutsol.dk/byg/vedligehold/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://hutsol.dk/byg/fraflytning/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://hutsol.dk/byg/indvendig-renovering/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://hutsol.dk/byg/hegn/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://hutsol.dk/byg/efterisolering/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://hutsol.dk/byg/tilbud/</loc><lastmod>2026-12-05</lastmod></url>
 </urlset>

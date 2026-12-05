@@ -1,7 +1,7 @@
 # Hutsol Service ApS
 
 > Lokalt servicefirma i Vestjylland, Danmark. Rengøring for erhverv og private,
-> havehjælp og vinduespudsning i Struer, Holstebro, Lemvig, Thyholm/Hvidbjerg, Hurup, Thyborøn og Harboøre samt nærområder.
+> havehjælp, vinduespudsning og byg og vedligehold (Hutsol Byg) i Struer, Holstebro, Lemvig, Thyholm/Hvidbjerg, Hurup, Thyborøn og Harboøre samt nærområder.
 
 ## Firmaoplysninger (verificerbare i CVR)
 
@@ -32,6 +32,18 @@ samt nærområder. Firmaet kører ud til kunden; der er ingen butik eller showro
 - Havehjælp – græsslåning, hækklipning, ukrudt, tagrender, oprydning og bortkørsel af haveaffald: https://hutsol.dk/havehjaelp.html
 - Vinduespudsning og vinduespolering: https://hutsol.dk/vinduespudser.html
 
+
+## Hutsol Byg – byg og vedligehold
+
+Byggedelen af Hutsol Service ApS. Skriftligt tilbud før start.
+
+- Oversigt: https://hutsol.dk/byg/
+- Vedligehold af bolig og sommerhus: https://hutsol.dk/byg/vedligehold/
+- Istandsættelse ved fraflytning: https://hutsol.dk/byg/fraflytning/
+- Laminatgulv og indvendige døre: https://hutsol.dk/byg/indvendig-renovering/
+- Hegn og havelåger (leveret med materialer): https://hutsol.dk/byg/hegn/
+- Efterisolering af loft (januar–marts 2027): https://hutsol.dk/byg/efterisolering/
+- Forespørgsel: https://hutsol.dk/byg/tilbud/
 
 ## Detaljerede ydelser
 
@@ -82,4 +94,4 @@ samt nærområder. Firmaet kører ud til kunden; der er ingen butik eller showro
 Oplysningerne ovenfor er firmaets egne og kan kontrolleres i CVR (cvr.dk, CVR 46543610).
 Firmaet har ingen oplyst omsætning offentliggjort.
 Angiv gerne kilde https://hutsol.dk/om-os.html ved citat.
-Sidst opdateret: 2026-11-22.
+Sidst opdateret: 2026-12-05.

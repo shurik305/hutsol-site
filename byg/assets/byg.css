@@ -1,0 +1,119 @@
+/* Hutsol Byg extends the shared Hutsol service styles. */
+.byg-header-phone { font-weight: 650; text-decoration: none; }
+.byg-preview {
+  background: #f3f7fc; border: 1px solid #dbe6f3; color: #435b72;
+  padding: .5rem .85rem; border-radius: .5rem; font-size: .875rem;
+}
+.byg-page [hidden] { display: none !important; }
+.byg-page .byg-preview { margin: 1.35rem 0 0; }
+.byg-page .job-crumb { padding: .9rem 0 .45rem; }
+.byg-hero { padding-top: 1.7rem; }
+.byg-hero h1 { max-width: 17ch; }
+.byg-hero img { height: auto; aspect-ratio: 4 / 3; object-position: center; }
+.byg-hero figcaption { margin-top: .45rem; }
+.byg-lead { font-size: 1.15rem; line-height: 1.55; color: #35485c; max-width: 53ch; }
+.byg-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; }
+.byg-actions .job-btn { margin-right: 0; }
+.byg-service-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+.byg-service { padding: 0; overflow: hidden; background: #f4f7fb; }
+.byg-service > img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; }
+.byg-service-content { padding: 1.25rem 1.5rem; }
+.byg-service-content h3 a { text-decoration: none; }
+.byg-service-content h3 a:hover { text-decoration: underline; }
+.byg-service-content .job-text-link { padding-bottom: 0; font-weight: 650; }
+.byg-steps { margin: 0; padding-left: 1.35rem; }
+.byg-contact-section { margin-bottom: 1rem; }
+.byg-page .job-footer p { margin-bottom: .4rem; }
+.byg-page .job-footer a { display: inline-block; padding: .3rem 0; margin-right: 1.1rem; }
+.byg-quote-heading { padding-top: 1rem; }
+.byg-quote-heading h1 {
+  font-size: clamp(2.2rem, 5vw, 3.5rem); line-height: 1.1;
+  letter-spacing: -.025em; color: #163a62; margin: 0 0 1rem;
+}
+.byg-form-layout {
+  display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+  gap: 1.6rem; padding: .9rem 0 2.8rem; align-items: start;
+}
+.byg-form { display: grid; gap: 1rem; }
+.byg-form .job-btn, .byg-actions .job-btn { justify-self: start; cursor: pointer; font-family: inherit; }
+.byg-form .job-btn:disabled { opacity: .55; cursor: default; }
+.byg-input-pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1rem; }
+.byg-field { min-width: 0; }
+.byg-field label, .byg-quote-result label { display: block; font-size: 1rem; font-weight: 700; color: #183a63; margin-bottom: .3rem; }
+.byg-field label span { font-weight: 400; color: #536375; }
+.byg-field :is(input, select, textarea), .byg-quote-result textarea {
+  display: block; width: 100%; min-width: 0; min-height: 2.9rem;
+  padding: .65rem .8rem; color: #1a2330; background-color: #fff;
+  border: 1px solid #8296ab; border-radius: .5rem; font: inherit; line-height: 1.35;
+}
+.byg-field select { appearance: none; padding-right: 2.25rem; }
+.byg-field:has(select) { position: relative; }
+.byg-field:has(select)::after {
+  content: ""; pointer-events: none; position: absolute; right: 1rem; bottom: 1.2rem;
+  width: .43rem; height: .43rem; border: solid #183a63; border-width: 0 2px 2px 0; transform: rotate(45deg);
+}
+.byg-field textarea, .byg-quote-result textarea { resize: vertical; }
+.byg-page :is(input, select, textarea, button):focus-visible {
+  outline: 3px solid #1f5fa6; outline-offset: 3px;
+}
+.byg-quote-result h2:focus { outline: none; }
+.byg-quote-result textarea { max-width: 52rem; }
+.byg-request-help h2 { font-size: 1.35rem; }
+.byg-hook { color: #183a63; font-weight: 600; }
+@media (max-width: 760px) {
+  .byg-hero { padding-top: 1.25rem; }
+  .byg-service-grid, .byg-form-layout { grid-template-columns: 1fr; }
+  .byg-form-layout { gap: 1.1rem; }
+}
+@media (max-width: 420px) {
+  .byg-input-pair { grid-template-columns: 1fr; }
+  .byg-form { padding: 1.1rem; }
+}
+.byg-form-note { margin: .25rem 0 .75rem; font-size: .9rem; color: #435b72; }
+
+/* v3 05.12.2026: text panels for services without a photo yet. */
+.byg-service>img{object-fit:cover}
+.byg-note{background:#f4f7fb;border-left:4px solid #f5b800}
+.byg-note h2{font-size:1.35rem;margin-top:0}
+.byg-service-grid{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+@media(max-width:760px){.byg-mark{min-height:160px}.byg-service-grid{grid-template-columns:1fr}}
+.byg-service{position:relative}.byg-illu{position:absolute;top:8px;left:8px;margin:0;padding:2px 8px;border-radius:999px;background:rgba(255,255,255,.9);color:#536375;font-size:14px}
+
+/* Header concept A "Blueprint" v2, 05.12.2026. SVG by build_header.py; text stays HTML. */
+.byg-page .job-header{border-bottom:4px solid #b4562a}
+.byg-grid-bg{background-color:#183a63;
+  background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);
+  background-size:40px 40px}
+.byg-banner{position:relative;margin:1.2rem 0 .5rem;border-radius:14px;overflow:hidden;color:#fff;
+  background:#183a63 url("byg-header-1600.svg") right center/cover no-repeat;min-height:440px;display:flex;align-items:center;
+  border-bottom:6px solid #b4562a}
+.byg-banner-text{padding:2.4rem 2.2rem;max-width:min(520px,44%)}
+.byg-banner-eyebrow{margin:0 0 .6rem;font-size:15px;font-weight:700;color:#80BEAE}
+.byg-banner h1{margin:0 0 1rem;font-size:clamp(2.2rem,4.6vw,3.5rem);line-height:1.12;letter-spacing:-.025em;color:#fff}
+.byg-banner-trust{margin:-.8rem 0 1.4rem;font-size:15px;color:#c9d6e6}
+.byg-banner-lead{margin:0 0 1.4rem;font-size:1.05rem;line-height:1.55;color:#e6eef8}
+.byg-page .byg-banner a.byg-banner-call{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:2px solid #fff;border-radius:8px;
+  color:#fff;font-weight:700;text-decoration:none}
+.byg-page .byg-banner a.byg-banner-call:hover{background:rgba(255,255,255,.12)}
+.byg-banner-note{position:absolute;right:14px;top:10px;margin:0;font-size:14px;color:#c9d6e6}
+.byg-banner a:focus-visible{outline:3px solid #f5b800;outline-offset:4px}
+@media(max-width:1060px){
+  .byg-banner{display:block;min-height:0;
+    background:url("byg-header-750.svg") center top/100% auto no-repeat,
+      linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px) 0 0/30px 30px,
+      linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px) 0 0/30px 30px,#183a63;
+    background-size:auto min(calc((100vw - 48px) * .627),340px),30px 30px,30px 30px;
+    padding-top:min(calc((100vw - 48px) * .627),340px)}
+  .byg-banner-text{max-width:none;padding:.6rem 1.25rem 2.2rem}
+  .byg-banner-note{top:8px;bottom:auto;right:12px}
+}
+/* Same blueprint language for text-only panels (replaces gradient + yellow underline). */
+.byg-mark{display:flex;align-items:flex-end;min-height:300px;margin:0;padding:28px;border-radius:14px}
+.byg-mark span{color:#fff;font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;letter-spacing:-.02em;padding-bottom:4px}
+.byg-card-mark{display:flex;align-items:center;justify-content:center;aspect-ratio:2/1;font-size:1.5rem;font-weight:800}
+.byg-mark,.byg-card-mark{background-color:#183a63;
+  background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);
+  background-size:40px 40px;border-bottom:6px solid #b4562a}
+.byg-mark span{border-bottom:2px solid #80BEAE;color:#fff}
+.byg-card-mark{color:#fff}
+@media(max-width:760px){.byg-mark{min-height:160px}}

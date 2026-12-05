@@ -9,6 +9,7 @@
   .service-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible;gap:8px;padding:12px 0 4px;}
   .service-nav a{display:flex;align-items:center;justify-content:center;min-width:0;min-height:44px;box-sizing:border-box;font-size:14px;padding:8px 6px;}
   .service-nav a.nav-book{display:none;}
+  .service-nav a:nth-last-child(2):nth-child(odd){grid-column:1/-1;}
 }
 .other-services{padding:44px 0;background:#f3f7fc;}
 .other-services h2{font-size:26px;color:#16487f;margin:0 0 6px;}
