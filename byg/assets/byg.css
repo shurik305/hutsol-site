@@ -137,3 +137,10 @@
 .byg-banner-text{position:relative;z-index:1}
 @media(max-width:1060px){.byg-banner{background:#f5f8fc;padding-top:0}.byg-banner-art{position:relative;right:auto;top:auto;transform:none;width:100%}}
 @media(max-width:1060px){.byg-banner-note{display:none}}
+
+/* Links between Byg service pages (audit 2026-12-06). */
+.byg-related{margin:40px 0 8px;padding-top:20px;border-top:1px solid #d9e0e8}
+.byg-related h2{font-size:1.15rem;margin:0 0 10px}
+.byg-related ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.byg-related a{display:inline-flex;align-items:center;min-height:44px;padding:6px 14px;border:1px solid #c9d3df;border-radius:999px;text-decoration:none;font-weight:600}
+.byg-related a:hover{background:#f1f5f9}
