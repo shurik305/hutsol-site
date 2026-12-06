@@ -76,10 +76,10 @@
   var STYLE = '' +
     '#hc-banner{position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:560px;margin:0 auto;' +
     'background:#fff;color:#1b2a3f;border:1px solid #c9d3df;border-radius:12px;box-shadow:0 8px 28px rgba(0,0,0,.18);' +
-    'padding:14px 16px 12px;font:14px/1.42 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}' +
+    'padding:14px 16px 12px;font:13px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}' +
     '@media (max-width:640px){#hc-banner{left:8px;right:8px;bottom:8px;padding:12px 12px 10px}}' +
     '@media (min-width:900px){#hc-banner{left:auto;margin:0;max-width:440px}}' +
-    '#hc-banner h2{font-size:16px;margin:0 0 6px}#hc-banner p{margin:0 0 6px}' +
+    '#hc-banner h2{font-size:15px;margin:0 0 6px}#hc-banner p{margin:0 0 6px}' +
     '#hc-banner a{color:#1f5fa6}' +
     '#hc-banner .hc-btns{display:flex;gap:10px;margin-top:10px}' +
     '#hc-banner button{flex:1 1 140px;min-height:44px;font-family:inherit;font-size:15px;font-weight:600;line-height:1.2;border-radius:8px;cursor:pointer;' +
@@ -109,8 +109,8 @@
     b.setAttribute('aria-labelledby', 'hc-title');
     b.innerHTML =
       '<h2 id="hc-title">Må vi måle vores annoncer?</h2>' +
-      '<p>Hutsol Service ApS vil gerne bruge cookies fra Google Ads til at måle, om vores annoncer fører til forespørgsler og bookinger, og så Google kan optimere visningen af vores annoncer. ' +
-      'Hvis du accepterer, sætter Google cookies (fx _gcl_au, 90 dage; alle cookies og levetider står i privatlivspolitikken) og modtager oplysninger om dit besøg: ' +
+      '<p>Hutsol Service ApS vil gerne bruge cookies fra Google Ads til at måle, om vores annoncer fører til forespørgsler og bookinger, og for at Google kan optimere visningen af dem. ' +
+      'Hvis du accepterer, modtager Google oplysninger om dit besøg: ' +
       'hvilken annonce du kom fra, hvilke sider du ser, tidspunkt, IP-adresse, browser- og enhedsoplysninger og et cookie-id. ' +
       'Google bruger også oplysningerne til egne formål, fx sikkerhed, analyse og annoncering. ' +
       'Vi bruger ikke oplysningerne til personlig annoncering.</p>' +
