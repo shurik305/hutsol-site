@@ -76,10 +76,12 @@
   var STYLE = '' +
     '#hc-banner{position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:560px;margin:0 auto;' +
     'background:#fff;color:#1b2a3f;border:1px solid #c9d3df;border-radius:12px;box-shadow:0 8px 28px rgba(0,0,0,.18);' +
-    'padding:18px 18px 16px;font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}' +
-    '#hc-banner h2{font-size:17px;margin:0 0 8px}#hc-banner p{margin:0 0 10px}' +
+    'padding:14px 16px 12px;font:14px/1.42 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}' +
+    '@media (max-width:640px){#hc-banner{left:8px;right:8px;bottom:8px;padding:12px 12px 10px}}' +
+    '@media (min-width:900px){#hc-banner{left:auto;margin:0;max-width:440px}}' +
+    '#hc-banner h2{font-size:16px;margin:0 0 6px}#hc-banner p{margin:0 0 6px}' +
     '#hc-banner a{color:#1f5fa6}' +
-    '#hc-banner .hc-btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}' +
+    '#hc-banner .hc-btns{display:flex;gap:10px;margin-top:10px}' +
     '#hc-banner button{flex:1 1 140px;min-height:44px;font-family:inherit;font-size:15px;font-weight:600;line-height:1.2;border-radius:8px;cursor:pointer;' +
     'background:#1b2a3f;color:#fff;border:2px solid #1b2a3f;padding:10px 14px}' +
     '#hc-banner button:focus-visible{outline:3px solid #80BEAE;outline-offset:2px}' +
