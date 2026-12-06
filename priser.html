@@ -74,21 +74,26 @@
 <link rel="stylesheet" href="assets/service-header.css?v=0e3ba5b301">
 <link rel="preload" as="image" type="image/webp" href="assets/mobile/privatrengoring-768.webp" media="(max-width:760px)" fetchpriority="high">
 <link rel="preload" as="image" type="image/webp" href="assets/mobile/privatrengoring-1536.webp" media="(min-width:761px)" fetchpriority="high">
+<link rel="stylesheet" href="/assets/ia-nav.css">
+<link rel="stylesheet" href="/assets/two-level-navigation.css">
 </head>
 <body>
   <header class="photo-header" style="--service-image:url('/assets/privatrengoring.jpg');--service-image-mobile:image-set(url('/assets/mobile/privatrengoring-768.webp') type('image/webp'),url('/assets/privatrengoring.jpg') type('image/jpeg'));--service-image-desktop:image-set(url('/assets/mobile/privatrengoring-1536.webp') type('image/webp'),url('/assets/privatrengoring.jpg') type('image/jpeg'))">
     <div class="wrap">
       <div class="top"><a class="brand" href="https://hutsol.dk/">Hutsol <span>Service</span> ApS</a><a href="tel:+4577178588">+45 77 17 85 88</a></div>
-      <nav aria-label="Vores ydelser">
-        <a href="https://hutsol.dk/rengoering.html">Rengøring</a>
-        <a href="https://hutsol.dk/havehjaelp.html">Havearbejde</a>
-        <a href="https://hutsol.dk/vinduespudser.html">Vinduespudsning</a>
-        <a href="https://hutsol.dk/byg/">Byg</a>
-        <a href="https://hutsol.dk/priser.html" aria-current="page">Priser</a>
-        <a class="book" href="https://hutsol.dk/bestil.html#book-tid">Book tid online</a>
-      </nav>
+      <nav class="ia-nav hutsol-primary" aria-label="Hovedmenu">
+      <a href="/#ydelser" aria-current="true">Hutsol Service</a>
+      <a href="/byg/">Hutsol Byg</a>
+      <a class="ia-nav-action nav-book" href="/bestil.html#book-tid">Book tid online</a>
+    </nav>
       <div class="price-hero">
         <h1>Priser på rengøring og havehjælp</h1>
+      <nav class="service-subnav service-subnav--hero" aria-label="Vores ydelser">
+        <a href="/rengoering.html">Rengøring</a>
+        <a href="/havehjaelp.html">Havearbejde</a>
+        <a href="/vinduespudser.html">Vinduespudsning</a>
+        <a aria-current="page" href="/priser.html">Priser</a>
+      </nav>
         <p class="intro">Alle priser på siden er til private og inkluderer moms.</p>
         <p class="intro"><b>Priserne gælder opgaver, der udføres i 2026.</b> Under hver pris står prisen fra 1. januar 2027.</p>
       </div>

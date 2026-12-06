@@ -20,25 +20,43 @@
   <link rel="stylesheet" href="../assets/service-pages.css?v=9a54d674c6">
   <link rel="stylesheet" href="../assets/site-nav.css?v=f7b66b6ef5">
   <link rel="stylesheet" href="../assets/service-header.css?v=0e3ba5b301">
-  <link rel="stylesheet" href="assets/byg.css?v=ed889b32a7">
+  <link rel="stylesheet" href="assets/byg.css?v=ca4f801f14">
+  <script src="/assets/coastal-house/drawing-viewer.js" defer></script>
   <script defer src="assets/source.js?v=3c411e5f6b"></script>
+<link rel="stylesheet" href="/assets/coastal-house/viewer.css">
+<link rel="stylesheet" href="/assets/ia-nav.css">
 </head>
 <body class="job-page byg-page has-sticky">
   <a class="job-skip" href="#indhold">Gå til indhold</a>
-  <header class="job-header">
+  <header class="job-header byg-blueprint-header">
+    <svg class="byg-header-drawing" viewBox="90 0 540 196" aria-hidden="true" focusable="false">
+      <g fill="none" stroke="#90b5d5" stroke-width="1">
+        <path opacity=".2" d="M92 146 492 197M110 128 566 187M152 113l450 57M191 98l435 56M231 83l369 47M123 166l177-81m-121 93 183-84m-124 93 187-86m-124 94 189-87m-116 91 184-83m-110 87 164-76"/>
+        <path opacity=".65" d="M173 134 477 174 586 124M190 140l-19 9m305 28-17 9m-285-39 289 38m-290-43 2 10m286 28 3 10m21-12 103-47m-101 42-4 10m107-57-4 10M190 83l-23-3m23 57-23-3m7-55v55m-5-55 10 2m-10 53 10 2"/>
+      </g>
+      <g fill="none" stroke="#a9cce8" stroke-linecap="round" stroke-linejoin="round">
+        <path fill="#244c74" d="M190 83l287 37v54l-287-37z"/>
+        <path fill="#204568" d="M477 120l98-45v54l-98 45z"/>
+        <path opacity=".45" d="M205 86v53m9-52v54m9-53v54m9-53v54m89-42v54m10-53v54m10-53v54m74-45v54m10-53v54m10-52v54m10-53v54m10-53v54m10-53v54m61-74v54m9-58v54m9-58v54m9-58v54m9-58v54"/>
+        <path fill="#183a63" d="M246 106l62 8v22l-62-8zM352 118l53 7v40l-53-7zM491 127l27-12v24l-27 12z"/>
+        <path opacity=".75" d="M277 110v22m101-11v40m-27-4 56 7-10 5-57-7z"/>
+        <path fill="#28567f" d="M190 83l49-60 287 37-49 60z"/>
+        <path fill="#2c5a83" d="M239 23l49 15 287 37-49-15z"/>
+        <path fill="#21496f" d="M477 120l49-60 49 15z"/>
+        <path opacity=".46" d="m211 86 49-60m-26 63 49-60m-26 63 49-60m-26 63 49-60m-26 63 49-60m-26 63 49-60m-26 63 49-60m-26 63 49-60m-26 63 49-60m-26 63 49-60m-26 63 49-60m-26 63 49-60"/>
+        <path stroke="#eac66b" d="m239 23 287 37"/>
+      </g>
+    </svg>
     <div class="job-wrap">
       <div class="job-top">
         <a class="job-brand" data-byg-link href="./">Hutsol <span>Byg</span></a>
         <a class="byg-header-phone" href="tel:+4577178588">+45 77 17 85 88</a>
       </div>
-      <nav class="service-nav" aria-label="Byg og vedligehold">
-        <a data-byg-link href="./" aria-current="page">Oversigt</a>
-        <a data-byg-link href="vedligehold/">Vedligehold</a>
-        <a data-byg-link href="fraflytning/">Fraflytning</a>
-        <a data-byg-link href="indvendig-renovering/">Gulve og døre</a>
-        <a data-byg-link href="hegn/">Hegn</a>
-        <a data-byg-link href="efterisolering/">Loftisolering</a>
-        <a class="nav-book" data-byg-link href="tilbud/">Bed om et tilbud</a>
+      <nav class="ia-nav ia-nav--sticky" aria-label="Hovedmenu">
+        <a href="/#ydelser">Hutsol Service</a>
+        <a href="/byg/" data-byg-link aria-current="page">Hutsol Byg</a>
+        <a href="/om-os.html">Om os</a>
+        <a class="ia-nav-action nav-book" data-byg-link href="tilbud/">Bed om et tilbud</a>
       </nav>
     </div>
   </header>
@@ -46,7 +64,7 @@
     <nav class="job-crumb" aria-label="Brødkrummer">
       <a href="https://hutsol.dk/">Forside</a><span aria-hidden="true">/</span><span aria-current="page">Hutsol Byg</span>
     </nav>
-    <section class="byg-banner" aria-labelledby="byg-h1">
+    <section class="byg-banner byg-focus-intro" aria-labelledby="byg-h1">
       <div class="byg-banner-text">
         <p class="byg-banner-eyebrow">Thyholm, Hurup, Struer, Lemvig og Holstebro</p>
         <h1 id="byg-h1">Byg og vedligehold</h1>
@@ -57,54 +75,39 @@
           <a class="byg-banner-call" href="tel:+4577178588">Ring 77 17 85 88</a>
         </div>
       </div>
-      <p class="byg-banner-note">Illustration</p>
     </section>
     <section class="job-section" id="ydelser" aria-labelledby="ydelser-title">
       <h2 id="ydelser-title">Det kan vi hjælpe med</h2>
-      <div class="job-grid byg-service-grid">
-        <article class="job-card byg-service">
-          <div class="byg-card-mark" aria-hidden="true">Vedligehold</div>
-          <div class="byg-service-content">
-            <h3><a data-byg-link href="vedligehold/">Vedligehold af bolig og sommerhus</a></h3>
+      <div class="byg-focus-layout" data-byg-focus>
+        <div class="byg-focus-options">
+          <a class="job-card byg-focus-option" data-byg-link data-focus-step="maintenance" href="vedligehold/" aria-labelledby="work-maintenance">
+            <h3 id="work-maintenance">Vedligehold af bolig og sommerhus</h3>
             <p>Døre der binder, løse lister, mindre reparationer og klargøring af sommerhuset.</p>
-            <a class="job-text-link" data-byg-link href="vedligehold/">Læs mere</a>
-          </div>
-        </article>
-        <article class="job-card byg-service">
-          <img src="assets/flytterengoering-ai.jpg" alt="" loading="lazy" decoding="async">
-          <p class="byg-illu">Illustration</p>
-          <div class="byg-service-content">
-            <h3><a data-byg-link href="fraflytning/">Istandsættelse ved fraflytning</a></h3>
+          </a>
+          <a class="job-card byg-focus-option" data-byg-link data-focus-step="move-out" href="fraflytning/" aria-labelledby="work-move-out">
+            <h3 id="work-move-out">Istandsættelse ved fraflytning</h3>
             <p>Rengøring, maling og mindre reparationer, så boligen er klar til næste lejer eller køber.</p>
-            <a class="job-text-link" data-byg-link href="fraflytning/">Læs mere</a>
-          </div>
-        </article>
-        <article class="job-card byg-service">
-          <img src="assets/laminat-600.webp" alt="" loading="lazy" decoding="async">
-          <p class="byg-illu">Illustration</p>
-          <div class="byg-service-content">
-            <h3><a data-byg-link href="indvendig-renovering/">Laminatgulv og indvendige døre</a></h3>
+          </a>
+          <a class="job-card byg-focus-option" data-byg-link data-focus-step="floor" href="indvendig-renovering/" aria-labelledby="work-floor">
+            <h3 id="work-floor">Laminatgulv og indvendige døre</h3>
             <p>Laminatgulv, fodlister og almindelige indvendige døre i boliger og sommerhuse.</p>
-            <a class="job-text-link" data-byg-link href="indvendig-renovering/">Læs mere</a>
-          </div>
-        </article>
-        <article class="job-card byg-service">
-          <img src="assets/hegn-laage-detalje.webp" alt="" loading="lazy" decoding="async">
-          <p class="byg-illu">Illustration</p>
-          <div class="byg-service-content">
-            <h3><a data-byg-link href="hegn/">Hegn og havelåger</a></h3>
+          </a>
+          <a class="job-card byg-focus-option" data-byg-link data-focus-step="fence" href="hegn/" aria-labelledby="work-fence">
+            <h3 id="work-fence">Hegn og havelåger</h3>
             <p>Træhegn og havelåger leveret med materialer. Mål, adgang og terræn afklares før tilbuddet.</p>
-            <a class="job-text-link" data-byg-link href="hegn/">Læs mere</a>
-          </div>
-        </article>
-        <article class="job-card byg-service">
-          <div class="byg-card-mark" aria-hidden="true">Efterisolering</div>
-          <div class="byg-service-content">
-            <h3><a data-byg-link href="efterisolering/">Efterisolering af loft</a></h3>
+          </a>
+          <a class="job-card byg-focus-option" data-byg-link data-focus-step="attic" href="efterisolering/" aria-labelledby="work-attic">
+            <h3 id="work-attic">Efterisolering af loft</h3>
             <p>Isolering af et uisoleret loftrum med adgang. Vi tager opgaverne fra januar til marts 2027.</p>
-            <a class="job-text-link" data-byg-link href="efterisolering/">Læs mere</a>
+          </a>
+        </div>
+        <figure class="byg-focus-figure">
+          <div class="byg-focus-drawing">
+            <img data-focus-poster src="/assets/coastal-house/facade.webp" width="800" height="440" alt="Træbeklædt hus med sadeltag, vinduer og terrasse" decoding="async">
+            <canvas class="bp3d" data-bp-focus data-bp-scene="build" data-bp-model="coastal" data-bp-look="service" data-bp-step="overview" data-bp-notes="off" aria-hidden="true"></canvas>
           </div>
-        </article>
+          <figcaption><span data-focus-caption></span>Principillustration</figcaption>
+        </figure>
       </div>
     </section>
     <section class="job-section job-split" aria-labelledby="forloeb">
@@ -120,6 +123,7 @@
       <aside class="job-card">
         <h3>Kender du os fra rengøring eller have?</h3>
         <p>Hutsol Byg er en del af samme firma. Har du allerede en aftale med os, så skriv det i forespørgslen.</p>
+        <p><a href="/byggepladsrengoering.html">Rengøring efter håndværkere</a></p>
       </aside>
     </section>
     <section class="job-section byg-contact-section">

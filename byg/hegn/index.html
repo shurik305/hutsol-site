@@ -21,8 +21,10 @@
   <link rel="stylesheet" href="../../assets/service-pages.css?v=9a54d674c6">
   <link rel="stylesheet" href="../../assets/site-nav.css?v=f7b66b6ef5">
   <link rel="stylesheet" href="../../assets/service-header.css?v=0e3ba5b301">
-  <link rel="stylesheet" href="../assets/byg.css?v=ed889b32a7">
+  <link rel="stylesheet" href="../assets/byg.css?v=ca4f801f14">
+  <script defer src="../../assets/bp3d-lazy.js?v=a07a56053d"></script>
   <script defer src="../assets/source.js?v=3c411e5f6b"></script>
+<link rel="stylesheet" href="/assets/ia-nav.css">
 </head>
 <body class="job-page byg-page has-sticky">
   <a class="job-skip" href="#indhold">Gå til indhold</a>
@@ -32,14 +34,11 @@
         <a class="job-brand" data-byg-link href="../">Hutsol <span>Byg</span></a>
         <a class="byg-header-phone" href="tel:+4577178588">+45 77 17 85 88</a>
       </div>
-      <nav class="service-nav" aria-label="Byg og vedligehold">
-        <a data-byg-link href="../">Oversigt</a>
-        <a data-byg-link href="../vedligehold/">Vedligehold</a>
-        <a data-byg-link href="../fraflytning/">Fraflytning</a>
-        <a data-byg-link href="../indvendig-renovering/">Gulve og døre</a>
-        <a data-byg-link href="../hegn/" aria-current="page">Hegn</a>
-        <a data-byg-link href="../efterisolering/">Loftisolering</a>
-        <a class="nav-book" data-byg-link href="../tilbud/?opgave=hegn">Bed om et tilbud</a>
+      <nav class="ia-nav ia-nav--sticky" aria-label="Hovedmenu">
+        <a href="/#ydelser">Hutsol Service</a>
+        <a href="/byg/" data-byg-link aria-current="true">Hutsol Byg</a>
+        <a href="/om-os.html">Om os</a>
+        <a class="ia-nav-action nav-book" data-byg-link href="../tilbud/?opgave=hegn">Bed om et tilbud</a>
       </nav>
     </div>
   </header>
@@ -57,12 +56,12 @@
           <a class="job-text-link" href="tel:+4577178588">Ring 77 17 85 88</a>
         </div>
       </div>
-      <figure>
-        <img src="../assets/hegn-1080.webp"
-          srcset="../assets/hegn-600.webp 600w, ../assets/hegn-1080.webp 1080w"
-          sizes="(max-width: 760px) calc(100vw - 40px), 510px"
-          width="1080" height="810" alt="Illustration af træhegn med vandrette brædder" decoding="async" fetchpriority="high">
-        <figcaption>Illustration</figcaption>
+      <figure class="byg-figure-3d">
+        <div class="f-drawing">
+          <img src="../assets/bp-byg-fence.webp" width="640" height="480" alt="Tegning af træhegn med havelåge, hængsler og skråstiver" decoding="async" fetchpriority="high">
+          <canvas class="bp3d" data-bp-scene="build" data-bp-look="service" data-bp-weight="0.6" data-bp-step="fence" aria-hidden="true"></canvas>
+        </div>
+        <figcaption>Tegning</figcaption>
       </figure>
     </section>
     <section class="job-section job-split">

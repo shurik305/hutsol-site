@@ -1,0 +1,54 @@
+.hutsol-home-book {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 13px;
+  border-radius: 999px;
+  background: #f5b800;
+  color: #1a2330;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.hutsol-home-book:hover { background: #ffd34d; }
+.hutsol-home-book:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+
+nav.service-subnav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: .55rem 0 .8rem;
+  padding: 0;
+}
+nav.service-subnav > a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 10px;
+  border: 1px solid #b8cce4;
+  border-radius: 7px;
+  background: #f5f8fc;
+  color: #16487f;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+}
+nav.service-subnav > a:hover { background: #e6eff9; border-color: #1f5fa6; }
+nav.service-subnav > a[aria-current], nav.service-subnav > a.is-active {
+  background: #16487f;
+  border-color: #16487f;
+  color: #fff;
+}
+nav.service-subnav > a:focus-visible { outline: 3px solid #1f5fa6; outline-offset: 2px; }
+nav.service-subnav--hero > a[aria-current], nav.service-subnav--hero > a.is-active { border-color: #fff; }
+nav.service-subnav--hero > a:focus-visible { outline-color: #f5b800; }
+
+@media (max-width: 640px) {
+  .hutsol-home-book { display: none; }
+  nav.service-subnav > a { padding-inline: 8px; }
+}

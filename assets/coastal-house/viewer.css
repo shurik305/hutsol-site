@@ -1,0 +1,99 @@
+.byg-blueprint-header {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background-image: radial-gradient(ellipse at 55% 65%, #23476c, transparent 65%);
+}
+.byg-header-drawing {
+  position: absolute;
+  z-index: -1;
+  top: 50%;
+  left: 54%;
+  width: clamp(350px, 38vw, 505px);
+  height: auto;
+  translate: -50% -50%;
+  opacity: .53;
+  pointer-events: none;
+}
+@media (max-width: 1000px) {
+  .byg-header-drawing { opacity: .35; }
+}
+@media (max-width: 760px) {
+  .byg-header-drawing {
+    left: 70%;
+    width: clamp(270px, 65vw, 420px);
+    opacity: .23;
+  }
+}
+@media (min-width: 761px) and (prefers-reduced-motion: no-preference) {
+  .byg-header-drawing { animation: byg-drawing-appear .7s ease-out both; }
+  @keyframes byg-drawing-appear {
+    from { opacity: .18; transform: translateY(8px); }
+  }
+}
+
+.byg-banner.byg-focus-intro {
+  display: block;
+  min-height: 0;
+  padding: clamp(1rem, 3vw, 2rem);
+  border-bottom: 1px solid #dbe6f3;
+}
+.byg-focus-intro .byg-banner-text { max-width: none; padding: 0; }
+.byg-focus-intro h1 { margin-bottom: .65rem; }
+.byg-focus-intro .byg-banner-lead { max-width: 62ch; margin-bottom: .7rem; }
+.byg-focus-intro .byg-banner-trust { margin: 0 0 .9rem; }
+.byg-focus-layout {
+  display: grid;
+  grid-template-columns: minmax(0, .87fr) minmax(0, 1.13fr);
+  gap: clamp(12px, 2.4vw, 26px);
+  align-items: start;
+}
+.byg-focus-options { display: grid; gap: .55rem; }
+.byg-focus-option {
+  display: block;
+  padding: .8rem 1rem;
+  color: inherit;
+  text-decoration: none;
+  border-inline-start: 4px solid transparent;
+}
+.byg-focus-option h3 {
+  margin: 0 0 .22rem;
+  color: #16487f;
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+.byg-focus-option p { margin: 0; }
+.byg-focus-option[data-focus-active], .byg-focus-option:focus-visible {
+  border-inline-start-color: #1f5fa6;
+  background: #e8f1fb;
+}
+.byg-focus-option:focus-visible { outline: 2px solid #1f5fa6; outline-offset: 3px; }
+.byg-focus-figure {
+  position: sticky;
+  top: 12px;
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid #dbe6f3;
+  border-radius: 10px;
+  background: #fff;
+}
+.byg-focus-drawing { position: relative; aspect-ratio: 800 / 440; background: #f5f8fc; }
+.byg-focus-drawing img { display: block; width: 100%; height: auto; }
+.byg-focus-drawing canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  pointer-events: none;
+}
+.byg-focus-drawing canvas[data-bp-ready] { opacity: 1; }
+.byg-focus-figure figcaption { padding: .6rem .8rem; color: #465769; font-size: .9rem; }
+@media (max-width: 740px) {
+  .byg-focus-layout { grid-template-columns: minmax(0, 1fr); }
+  .byg-focus-figure { position: static; grid-row: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .byg-focus-drawing canvas[data-bp-ready] { opacity: 0; }
+}

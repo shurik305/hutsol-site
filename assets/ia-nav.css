@@ -1,0 +1,54 @@
+/* Main navigation across Service, Byg and shared pages. */
+header .ia-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 0 2px;
+}
+
+header .ia-nav > a {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 6px 12px;
+  border: 1px solid rgba(255, 255, 255, .36);
+  border-radius: 999px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.15;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+header .ia-nav > a:hover { background-color: rgba(255, 255, 255, .15); }
+
+header .ia-nav > a[aria-current] {
+  border-color: #fff;
+  background-color: #fff;
+  color: #16487f;
+}
+
+header .ia-nav > a.ia-nav-action {
+  margin-left: auto;
+  border-color: #f5b800;
+  background-color: #f5b800;
+  color: #1a2330;
+}
+
+header .ia-nav > a:focus-visible {
+  outline: 3px solid #f5b800;
+  outline-offset: 3px;
+}
+
+.f-header .ia-nav { padding: 0; }
+
+@media (max-width: 640px) {
+  header .ia-nav > a { padding-inline: 8px; }
+  header .ia-nav > a.ia-nav-action { margin-left: 0; }
+  header .ia-nav--sticky > a.ia-nav-action { display: none; }
+  .f-header .ia-nav { order: 4; flex: 1 0 100%; }
+}

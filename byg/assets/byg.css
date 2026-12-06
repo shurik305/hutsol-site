@@ -117,3 +117,23 @@
 .byg-mark span{border-bottom:2px solid #80BEAE;color:#fff}
 .byg-card-mark{color:#fff}
 @media(max-width:760px){.byg-mark{min-height:160px}}
+
+/* 3D drawings, standard palette, thin lines, no blue sheet (owner 2026-12-05). Engine lazy-loaded by bp3d-lazy.js. */
+.f-drawing{position:relative;overflow:hidden;isolation:isolate}
+.f-drawing img{display:block;width:100%;height:auto}
+.f-drawing canvas{position:absolute;inset:0;width:100%;height:100%;opacity:0;pointer-events:none}
+.f-drawing-live canvas[data-bp-renderer="webgl"]{opacity:1;transition:opacity .35s 1.45s}
+@media (prefers-reduced-motion:reduce){.f-drawing-live canvas[data-bp-renderer="webgl"]{opacity:0;transition:none}}
+.byg-figure-3d .f-drawing{border-radius:12px;background:#f5f8fc}
+.byg-banner{background:#f5f8fc;color:#1a2330;border:1px solid #dbe6f3}
+.byg-banner h1{color:#183a63}
+.byg-banner-eyebrow{color:#1f5fa6}
+.byg-banner-lead{color:#2d3b4b}
+.byg-banner-trust{color:#465769}
+.byg-banner-note{color:#465769}
+.byg-page .byg-banner a.byg-banner-call{border-color:#183a63;color:#183a63}
+.byg-page .byg-banner a.byg-banner-call:hover{background:#e8eff8}
+.byg-banner-art{position:absolute;right:0;top:50%;transform:translateY(-50%);width:min(56%,640px);z-index:0}
+.byg-banner-text{position:relative;z-index:1}
+@media(max-width:1060px){.byg-banner{background:#f5f8fc;padding-top:0}.byg-banner-art{position:relative;right:auto;top:auto;transform:none;width:100%}}
+@media(max-width:1060px){.byg-banner-note{display:none}}
